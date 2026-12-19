@@ -1,0 +1,32 @@
+[
+  {
+    "id": "finder-australia",
+    "organisation": "Finder Australia",
+    "sector": "Finance & Banking",
+    "url": "https://www.finder.com.au/finder-group-privacy-cookies-policy"
+  },
+  {
+    "id": "employment-hero",
+    "organisation": "Employment Hero",
+    "sector": "Tech, HR & Marketplaces",
+    "url": "https://employmenthero.com/legals/privacy-policy/"
+  },
+  {
+    "id": "travelex-australia",
+    "organisation": "Travelex Australia",
+    "sector": "Banking, Lending & Fintech",
+    "url": "https://www.travelex.com.au/product-disclosure-documents-and-terms-conditions/privacy-policy"
+  },
+  {
+    "id": "momentum-energy",
+    "organisation": "Momentum Energy",
+    "sector": "Telco, Energy & Infrastructure",
+    "url": "https://www.momentumenergy.com.au/privacy-policy"
+  },
+  {
+    "id": "commonwealth-bank",
+    "organisation": "Commonwealth Bank",
+    "sector": "Finance & Banking",
+    "url": "https://www.commbank.com.au/support/privacy.html"
+  }
+]

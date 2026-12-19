@@ -1,0 +1,38 @@
+name: Watch AU ADM Privacy Policies
+
+on:
+  schedule:
+    # Weekly on Monday at 08:00 AEST (Sunday 22:00 UTC)
+    - cron: '0 22 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Run AU ADM Policy Watch
+        id: adm_watch
+        uses: ./
+        with:
+          urls-file: examples/au-sample-urls.json
+          baseline-file: snapshot.json
+          fail-on-change: 'false'
+          write-summary: 'true'
+
+      - name: Upload JSON watch report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: au-adm-watch-report
+          path: ${{ steps.adm_watch.outputs.report-json }}
+          retention-days: 30
+
+      - name: Print summary status
+        if: always()
+        run: echo "Policies with detected changes: ${{ steps.adm_watch.outputs.changed-count }}"

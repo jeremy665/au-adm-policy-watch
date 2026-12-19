@@ -1,0 +1,44 @@
+{
+  "name": "au-adm-policy-watch",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and GitHub Action to watch public Australian privacy policies for Privacy Act APP 1.7-1.9 automated decision-making (ADM) wording and human-review route diffs.",
+  "type": "module",
+  "license": "MIT",
+  "author": "The AI Consultancy Australia",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "au-adm-policy-watch": "./bin/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "examples/",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/watch.test.mjs",
+    "watch": "node ./bin/cli.mjs"
+  },
+  "keywords": [
+    "australia",
+    "privacy-act",
+    "app-1-7",
+    "app-1-8",
+    "app-1-9",
+    "oaic",
+    "automated-decision-making",
+    "adm",
+    "privacy-policy",
+    "policy-diff",
+    "github-action",
+    "zero-dependencies"
+  ]
+}
